@@ -1,0 +1,9 @@
+{
+  "devDependencies": {
+    "jest": "^29.7.0"
+  },
+  "type": "module",
+  "scripts": {
+    "test:variant10": "node --experimental-vm-modules node_modules/jest/bin/jest.js libs/variant10.test.js --passWithNoTests"
+  }
+}
